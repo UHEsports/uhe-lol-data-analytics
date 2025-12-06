@@ -1,0 +1,9 @@
+psycopg2
+pangres
+sqlalchemy
+python-dotenv
+pygsheets
+requests
+pandas
+tqdm
+pyarrow

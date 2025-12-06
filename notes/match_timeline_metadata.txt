@@ -1,0 +1,51 @@
+retrieve the user puuid and set it here
+
+TimelineDto > MetadatTimeLineaDto
+- dataVersion
+- matchId
+
+TimelineDto > InfoTimeLineDto
+- endOfGameResult
+- frameInterval
+
+TimelineDto > InfoTimeLineDto > List[ParticipantTimeLineDto]
+- participantId
+- puuid
+
+TimelineDto > InfoTimeLineDto > List[FramesTimeLineDto]
+- timestamp
+
+TimelineDto > InfoTimeLineDto > List[FramesTimeLineDto] > List[EventsTimeLineDto]
+- timestamp
+- realTimestamp
+- type
+
+TimelineDto > InfoTimeLineDto > List[FramesTimeLineDto] > ParticipantFramesDto > Dict[ParticipantFrameDto]
+- currentGold
+- goldPerSecond
+- level
+- jungleMinionsKilled
+- participantId
+- totalGold
+- xp
+
+TimelineDto > InfoTimeLineDto > List[FramesTimeLineDto] > ParticipantFramesDto > Dict[ParticipantFrameDto] > ChampionStatsDto
+- health
+- healthMax
+- power
+- powerMax
+
+TimelineDto > InfoTimeLineDto > List[FramesTimeLineDto] > ParticipantFramesDto > Dict[ParticipantFrameDto] > PositionDto
+- x
+- y
+
+
+
+
+ChampionStatsDto
+DamageStatsDto
+
+
+
+
+
